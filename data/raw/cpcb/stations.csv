@@ -1,0 +1,27 @@
+station_id,cpcb_station_name,city,state,latitude,longitude,station_type,agency,metro_group,pollutants,active_from,notes
+DL001,"Anand Vihar, Delhi - DPCC",Delhi,Delhi,28.6469,77.3160,traffic,DPCC,DELHI_NCR,PM2.5;PM10;NO2;SO2;CO;Ozone;NH3,,VERIFY COORDINATE. Roadside + bus terminal; expect high representativeness error
+DL002,"R K Puram, Delhi - DPCC",Delhi,Delhi,28.5632,77.1868,urban,DPCC,DELHI_NCR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Residential
+DL003,"Sirifort, Delhi - CPCB",Delhi,Delhi,28.5504,77.2159,urban,CPCB,DELHI_NCR,PM2.5;PM10;NO2;SO2;CO;Ozone;NH3,,VERIFY COORDINATE
+DL004,"Najafgarh, Delhi - DPCC",Delhi,Delhi,28.5700,76.9339,residential,DPCC,DELHI_NCR,PM2.5;PM10;NO2;CO;Ozone,,VERIFY COORDINATE. Western edge; closer to Haryana burning
+UP001,"Sector-125, Noida - UPPCB",Noida,Uttar Pradesh,28.5447,77.3232,urban,UPPCB,DELHI_NCR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Same metro as Delhi - metro_group shared deliberately
+HR001,"Vikas Sadan, Gurugram - HSPCB",Gurugram,Haryana,28.4501,77.0263,urban,HSPCB,DELHI_NCR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Same metro as Delhi
+PB001,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana,Punjab,30.9010,75.8073,urban,PPCB,LUDHIANA,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Core stubble-burning region
+PB002,"Model Town, Patiala - PPCB",Patiala,Punjab,30.3398,76.3869,urban,PPCB,PATIALA,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Core burning region
+PB003,"Golden Temple, Amritsar - PPCB",Amritsar,Punjab,31.6200,74.8765,urban,PPCB,AMRITSAR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Northwest Punjab
+PB004,"Civil Line, Jalandhar - PPCB",Jalandhar,Punjab,31.3260,75.5762,urban,PPCB,JALANDHAR,PM2.5;PM10;NO2;CO;Ozone,,VERIFY COORDINATE
+HR002,"Sector-16A, Faridabad - HSPCB",Faridabad,Haryana,28.4089,77.3178,industrial,HSPCB,DELHI_NCR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE
+HR003,"Sector-12, Karnal - HSPCB",Karnal,Haryana,29.6857,76.9905,urban,HSPCB,KARNAL,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Between Punjab fires and Delhi - good transport site
+HR004,"Sector-2 IMT, Rohtak - HSPCB",Rohtak,Haryana,28.8955,76.6066,urban,HSPCB,ROHTAK,PM2.5;PM10;NO2;CO;Ozone,,VERIFY COORDINATE
+HR005,"Model Town, Hisar - HSPCB",Hisar,Haryana,29.1492,75.7217,urban,HSPCB,HISAR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Western Haryana
+UP002,"Talkatora District Industries Center, Lucknow - UPPCB",Lucknow,Uttar Pradesh,26.8340,80.8917,industrial,UPPCB,LUCKNOW,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Central IGP
+UP003,"Nehru Nagar, Kanpur - UPPCB",Kanpur,Uttar Pradesh,26.5045,80.2469,urban,UPPCB,KANPUR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE
+UP004,"Ardhali Bazar, Varanasi - UPPCB",Varanasi,Uttar Pradesh,25.3505,82.9083,urban,UPPCB,VARANASI,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Eastern IGP
+UP005,"Sanjay Palace, Agra - UPPCB",Agra,Uttar Pradesh,27.1893,78.0098,urban,UPPCB,AGRA,PM2.5;PM10;NO2;CO;Ozone,,VERIFY COORDINATE
+UP006,"Nishant Ganj, Lucknow - UPPCB",Lucknow,Uttar Pradesh,26.8698,80.9613,urban,UPPCB,LUCKNOW,PM2.5;PM10;NO2;CO;Ozone,,VERIFY COORDINATE. Second Lucknow site
+BR001,"DRM Office Danapur, Patna - BSPCB",Patna,Bihar,25.6270,85.0653,urban,BSPCB,PATNA,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Far eastern IGP
+BR002,"Collectorate, Muzaffarpur - BSPCB",Muzaffarpur,Bihar,26.1225,85.3906,urban,BSPCB,MUZAFFARPUR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE
+BR003,"Shikarpur House, Gaya - BSPCB",Gaya,Bihar,24.7960,84.9945,urban,BSPCB,GAYA,PM2.5;PM10;NO2;CO;Ozone,,VERIFY COORDINATE. Southern edge of IGP
+RJ001,"Shastri Nagar, Jaipur - RSPCB",Jaipur,Rajasthan,26.9414,75.8005,urban,RSPCB,JAIPUR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Semi-arid; different aerosol regime
+RJ002,"Collectorate, Jodhpur - RSPCB",Jodhpur,Rajasthan,26.2586,73.0060,urban,RSPCB,JODHPUR,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. Dust-dominated; tests model generalisation
+MP001,"TT Nagar, Bhopal - MPPCB",Bhopal,Madhya Pradesh,23.2352,77.4055,urban,MPPCB,BHOPAL,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. OUTSIDE IGP - spatial generalisation test
+MP002,"Vijay Nagar, Indore - MPPCB",Indore,Madhya Pradesh,22.7500,75.8900,urban,MPPCB,INDORE,PM2.5;PM10;NO2;SO2;CO;Ozone,,VERIFY COORDINATE. OUTSIDE IGP - spatial generalisation test

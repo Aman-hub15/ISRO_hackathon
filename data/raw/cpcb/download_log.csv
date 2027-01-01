@@ -1,0 +1,4 @@
+station_id,cpcb_station_name,city,parameters,time_step,start_date,end_date,download_date,filename,n_rows,status,notes
+PB001,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana,PM2.5;PM10;NO2;SO2;CO;Ozone,15min,2023-11-01,2023-11-07,2026-12-02,PB001_Ludhiana_20231101_20231107.csv,672,ok,EXAMPLE ROW - replace with your own
+DL001,"Anand Vihar, Delhi - DPCC",Delhi,PM2.5;PM10;NO2;SO2;CO;Ozone;NH3,15min,2023-11-01,2023-11-07,2026-12-02,DL001_AnandVihar_20231101_20231107.csv,672,ok,EXAMPLE ROW - replace with your own
+MP001,"TT Nagar, Bhopal - MPPCB",Bhopal,PM2.5;PM10;NO2;SO2;CO;Ozone,15min,2023-11-01,2023-11-07,2026-12-02,MP001_Bhopal_20231101_20231107.csv,0,empty,"EXAMPLE ROW - status vocabulary: ok / partial / failed / empty"
